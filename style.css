@@ -1,0 +1,491 @@
+body {
+    background-color: rgb(0,21,1); /* Define a cor de fundo da página */
+}
+
+* {
+    margin: 0; padding: 0; /* Remove o espaçamento padrão de todos os elementos */
+    box-sizing: border-box; /* Garante que o padding e a border não aumentem o tamanho total do elemento */
+    font-family: Verdana, Geneva, Tahoma, sans-serif; /* Define a família de fontes padrão */
+    outline: none; border: none; /* Remove contornos e bordas automáticas de elementos como botões e inputs */
+    text-decoration: none; /* Remove o sublinhado padrão de links (tags <a>) */
+    transition: 0.2s linear; /* Cria uma transição suave de 0.2 segundos para mudanças de estado (ex: hover) */
+}
+
+html {
+    font-size: 62.5%; /* Truque: 1rem passa a valer 10px, facilitando cálculos matemáticos */
+    scroll-behavior: smooth; /* Faz a página deslizar suavemente ao clicar em links internos */
+    scroll-padding-top: 9rem; /* Cria um respiro no topo ao navegar por âncoras para não cobrir o título com o header fixo */
+    overflow-x: hidden; /* Esconde a barra de rolagem horizontal se algo "vazar" da tela */
+}
+
+
+
+/* ------------------ Seção Header: inicio --------------------- */
+
+header {
+    position: fixed; /* Mantém o cabeçalho fixo no topo enquanto rola a página */
+    top: 0; left: 0; right: 0; /* Alinha o cabeçalho nas extremidades superiores e laterais */
+    background-color: #000000; /* Define o fundo preto para o cabeçalho */
+    padding: 2rem 9%; /* Define 20px de espaço interno vertical e 9% horizontal para centralizar o conteúdo */
+    display: flex; /* Ativa o Flexbox para organizar os itens internos */
+    align-items: center; /* Centraliza verticalmente a logo e os links */
+    justify-content: space-between; /* Da afastamento nos itens, colocando espaços entre eles jogando para o canto */
+    z-index: 1; /* Garante que o header fique acima de qualquer outro elemento visual da página */
+    box-shadow: 0 0.5rem 1rem rgb(0,0,0,0.1) /* Adiciona uma sombra sutil abaixo do header */
+}
+
+header .Logo {
+    font-size: 3rem; /* Define o tamanho da fonte da logo (30px) */
+    color: #ffffff; /* Define a cor branca para o texto da logo */
+    font-weight: bolder; /* Deixa o texto da logo bem grosso/negrito */
+}
+
+header .Logo span {
+    color: green; /* Muda a cor apenas da parte da logo que estiver dentro da tag <span> para verde */
+}
+
+header .Navegar a{
+    font-size: 2rem; /* Define o tamanho dos links de navegação (20px) */
+    padding: 0 1.5rem; /* Cria um espaçamento lateral entre os links */
+    color: #ffffff; /* Define a cor branca para os links */
+}
+
+header .Navegar a:hover{
+    color: green; /* Altera a cor do link para verde quando o mouse passa por cima */
+}
+
+header .icons a{
+    font-size: 3rem; /* Define o tamanho dos ícones do header (30px) */
+    color: #ffffff; /* Cor branca para os ícones */
+    margin-left: 1.5rem; /* Espaçamento entre os ícones */
+}
+
+header .icons a:hover{
+    color: green; /* Efeito visual verde ao passar o mouse sobre os ícones */
+}
+
+header #menu {
+    display: none; /* Esconde o input checkbox usado para o controle do menu mobile */
+}
+
+
+header .bx-menu {
+    font-size: 3.5rem; /* Tamanho do ícone de menu (hambúrguer) */
+    color: #ffffff; /* Cor branca para o ícone */
+    border-radius: 0.5rem; /* Arredonda levemente os cantos da borda do ícone */
+    padding: 0.5rem 1.5rem; /* Espaço interno do ícone */
+    cursor: pointer; /* Muda o cursor para "mãozinha" ao passar sobre o ícone */
+    border: 0.1rem solid rgba(255, 255, 255, 0.301); /* Adiciona uma borda fina e transparente */
+    display:none; /* Esconde o ícone por padrão (será mostrado apenas no mobile) */
+}
+
+/* ------------------ Seção Header: Fim --------------------- */
+
+
+/* ------------------ Seção Homer: inicio --------------------- */
+
+section.Home {
+    display: flex; /* Ativa o Flexbox na seção inicial */
+    align-items: center; /* Centraliza o conteúdo da Home verticalmente */
+    min-height: 100vh; /* Faz a seção ocupar pelo menos 100% da altura da tela */
+    margin-top: 7rem; /* Compensa a altura do header fixo para o conteúdo não começar atrás dele */
+    background: url(./img/image.png) no-repeat; /* Define a imagem de fundo sem repetição */
+    background-size: cover; /* Faz a imagem cobrir toda a área da seção */
+    background-position: center; /* Centraliza a imagem de fundo */
+}
+
+/* ------------------ Seção Homer: Fim --------------------- */
+
+
+/* ------------------ Seção Cardápio: inicio --------------------- */
+
+.titulo{
+    margin-top: 10rem; /* Espaçamento superior para títulos */
+    margin-bottom: 3rem; /* Espaçamento inferior para títulos */
+    text-align: center; /* Centraliza o texto horizontalmente */
+    font-size: 40px; /* Tamanho da fonte do título */
+    color: white; /* Cor do título */
+}
+
+.Cardapio .container{
+    display: flex; /* Organiza os itens do cardápio (texto e imagem) lado a lado */
+    align-items: center; /* Alinha os itens verticalmente no centro */
+    justify-content: space-between; /* Distribui o espaço entre os itens */
+    font-size: 20px; /* Tamanho do texto interno */
+    color: white; /* Cor do texto */
+    margin-top: 1.5rem; /* Espaço superior */
+    border: 0.1rem solid rgba(255, 255, 255, 0.1); /* Borda muito suave */
+    border-radius: 3rem; /* Bordas bem arredondadas */
+    background-color: rgba(255, 255, 255, 0.1); /* Fundo branco com muita transparência */
+    backdrop-filter: blur(10px); /* Efeito de Glassmorphism (vidro fosco) */
+    padding: 4rem; /* Espaçamento interno grande */
+}
+
+.Cardapio .container span{
+    color: orange; /* Cor de destaque laranja para textos específicos */
+    font-size: 50px; /* Tamanho de fonte maior para o destaque */
+    font-weight: bold; /* Deixa o texto em negrito */
+}
+
+.btn-cardapio {
+    display: inline-block; /* Faz o link se comportar como um bloco para aceitar margens e preenchimento */
+    margin-top: 2rem; /* Espaço acima do botão */
+    background: #312314; /* Cor de fundo marrom escura */
+    color: white; /* Cor do texto do botão */
+    padding: 1.2rem 3rem; /* Espaçamento interno do botão */
+    border-radius: 1rem; /* Arredondamento suave dos cantos */
+    font-size: 1.6rem; /* Tamanho da fonte */
+    transition: 0.3s; /* Suaviza a transição de cores e transformações */
+}
+
+.btn-cardapio:hover {
+    background: #4a351f; /* Altera a cor de fundo no hover */
+    transform: scale(1.05); /* Aumenta levemente o tamanho do botão ao passar o mouse */
+}
+
+.Cardapio .container img{
+    width: 400px; /* Define a largura fixa para a imagem do cardápio */
+    display: flex; /* Garante o comportamento de bloco flexível */
+}
+
+/* ------------------ Seção Cardápio: Fim --------------------- */
+
+
+/* ------------------ Seção Sobre: inicio --------------------- */
+
+.tituloSobre{
+    margin-top: 10rem; /* Espaçamento para o título da seção Sobre */
+    margin-bottom: 3rem; 
+    text-align: center;
+    font-size: 40px;
+    color: white;
+}
+
+section.Sobre{
+    margin-top: 20rem; /* Espaçamento grande para separar visualmente a seção */
+}
+
+.Sobre .container{
+    display: flex; /* Lado a lado: imagem e texto */
+    justify-content: space-between;
+    color: white;
+    margin-top: 1.5rem;
+    border: 0.1rem solid rgba(255, 255, 255, 0.1);
+    border-radius: 3rem; 
+    background-color: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(10px); /* Mantém o efeito de vidro fosco */
+}
+
+.Sobre .tituloSobre{
+    text-align:left; /* Alinha o título interno da seção à esquerda */
+    font-size: 45px;
+    padding-left: 4rem; /* Espaçamento interno à esquerda */
+}
+
+.Sobre .texto{
+    font-size: 35px; /* Tamanho grande para o parágrafo explicativo */
+    padding: 4rem; 
+    padding-right: 25rem; /* Cria um recuo largo à direita para não bater na imagem */
+}
+
+.Sobre .container img{
+    width: 600px; /* Imagem maior para a seção institucional */
+    display: flex;
+    padding: 4rem;
+}
+
+.Sobre .texto span{
+    color: gold; /* Destaque em dourado para palavras importantes no texto Sobre */
+}
+
+/* ------------------ Seção Sobre: Fim --------------------- */
+
+
+/* ------------------ Seção Contato: inicio --------------------- */
+
+.tituloContato{
+    margin-top: 10rem;
+    text-align: center;
+    font-size: 40px;
+    color: white;
+}
+
+.Contatos .row{
+    margin-top: 3rem;
+    display: flex; /* Organiza os itens de contato em linha */
+    border: 0.1rem solid rgba(255, 255, 255, 0.1);
+    border-radius: 3rem; 
+    background-color: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(10px); 
+}
+
+.Contatos .row form{
+    align-items: center; /* Centraliza os campos dentro do formulário */
+    flex: 1 1 40rem; /* Define que o formulário crescerá e terá uma base de 400px */
+    padding: 2rem 2.5rem;
+    box-shadow: 0 0.5rem 1.5rem rgb(0,0,0,0.1); /* Sombra externa suave */
+    display: flex;
+    flex-direction: column; /* Organiza os campos um abaixo do outro */
+    gap: 1.5rem; /* Cria um espaçamento vertical padrão entre os campos */
+}
+
+.Contatos .row form .box{
+    width: 40%; /* Largura inicial do campo de entrada */
+    padding: 1.5rem;
+    font-size: 1.7rem;
+    color: #333; /* Cor do texto digitado */
+    background: rgb(255, 255, 255); /* Fundo branco para os campos */
+    border: 0.1rem solid rgb(0,0,0,0.1);   
+    border-radius: 0.5rem;
+    margin:0;
+}
+
+.Contatos .row form .box:focus{
+    border-color: rgb(0,21,1); /* Altera a cor da borda ao clicar no campo para digitar */
+}
+
+
+.Contatos .row form textarea{
+    height: 15rem; /* Define a altura fixa para o campo de mensagem */
+    resize: none; /* Impede o usuário de mudar o tamanho da caixa de texto */
+}
+
+.Contatos .row .btn{
+    margin-top: 2rem;
+    background: #312314;
+    color: white;
+    font-weight: bold;
+    padding: 1.2rem 3rem;
+    border-radius: 1rem;
+    font-size: 1.6rem;
+    transition: 0.3s;
+}
+
+.Contatos .row .btn:hover {
+    background: #4a351f; 
+    transform: scale(1.05);
+}
+
+/* ------------------ Seção Contato: Fim --------------------- */
+
+
+/* ------------------ Seção Footer: inicio --------------------- */
+
+.footer {
+    margin-top: 8rem; /* Distância da última seção antes do rodapé */
+    bottom : 0; left: 0; right: 0; /* Alinha o rodapé nas bordas inferiores/laterais */
+    background-color: #000000; /* Fundo preto */
+    padding: 0.8rem 9%; /* Espaçamento interno vertical curto e horizontal de 9% */
+    align-items: center; /* Alinha conteúdo centralmente */
+    box-shadow: 0 0.5rem 1rem rgb(0,0,0,0.1) /* Sombra decorativa */
+}
+
+.footer .box-container{
+    display: flex; /* Organiza as colunas do footer lado a lado */
+    flex-wrap: wrap; /* Permite que as colunas quebrem linha se necessário */
+    gap: 1.5rem; /* Espaço entre as colunas */
+    align-items: flex-start; /* Alinha o topo das colunas */
+    justify-content: space-between; /* Distribui as colunas horizontalmente */
+}
+
+.footer .box-container .box{
+    flex: 0 1 25rem; /* As colunas têm base de 250px e não crescem sozinhas */
+    text-align: left; /* Alinha os textos à esquerda */
+}
+
+.footer .box-container .box h3{
+    color: white;
+    font-size: 2.5rem; /* Tamanho do título da coluna */
+    padding: 1rem 0; /* Espaçamento vertical */
+}
+
+.footer .box-container .box a{
+    display: block; /* Cada link no footer ocupa sua própria linha */
+    color: rgba(255, 255, 255, 0.644); /* Cor branca com transparência */
+    font-size: 1.5rem;
+    padding: 1rem 0;
+}
+
+.footer .box-container .box a:hover{
+    color: gold; /* Efeito dourado ao passar o mouse nos links do rodapé */
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+.footer .credito{
+    text-align: center; /* Centraliza o texto de copyright/crédito */
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+    padding-top: 2.5rem;
+    font-size: 2rem;
+    color: #ffffff6c;
+    border-top: 1rem solid rgb(0,0,0,0.1); /* Linha divisória superior fina */
+}
+
+.footer .credito span{
+    color: gold; /* Destaque dourado para o nome do desenvolvedor/empresa */
+}
+
+/* ------------------ Seção Footer: Fim --------------------- */
+
+
+/* --- INÍCIO DA RESPONSIVIDADE --- */
+
+@media (max-width: 991px){
+    html {
+      font-size: 55%; /* Reduz o tamanho da fonte base, diminuindo proporcionalmente tudo que usa REM */
+    }
+
+    header {
+        padding: 2rem; /* Reduz o padding lateral do cabeçalho */
+    }
+}
+
+@media (max-width: 768px){
+    header .bx-menu {
+      display: block; /* Mostra o ícone de menu hambúrguer em telas pequenas */
+    }
+
+    header .Navegar{
+        position: absolute; /* Tira o menu do fluxo e o posiciona sobre a página */
+        top: 100%; left: 0; right: 0; /* Alinha o menu logo abaixo do header */
+        background: #1f1e1e;; /* Fundo escuro para o menu mobile */
+        border-top: 0.1rem solid rgb(0,0,0,0.1);
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0); /* Esconde o menu usando recorte (efeito de cortina) */
+    }
+
+    /* Quando o input #menu estiver marcado (checado), altera o recorte do menu .Navegar */
+    header #menu:checked ~ .Navegar{
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%); /* Mostra o menu completamente */
+    }
+
+    header .Navegar a{
+        display: block; /* Faz os links ocuparem a largura total da linha */
+        margin: 1.5rem;
+        padding: 1.5rem;
+        background: rgb(0,21,1); /* Fundo verde escuro para os botões do menu */
+        border: 0.1rem solid rgb(0,0,0,0.1);
+    }
+
+    section.Home{
+        min-height: 60vh; /* Diminui a altura mínima da home no celular */
+        margin-top: 8rem; 
+        background-position: center; 
+    }
+
+    .Cardapio div {
+        flex-direction: column; /* Empilha os itens verticalmente */
+        text-align: center; /* Centraliza os textos */
+        padding: 3rem 2rem;
+        margin: 2rem 5%; /* Adiciona margens laterais para o container não colar nos cantos */
+    }
+
+    .Cardapio .container img {
+        width: 100%; /* Imagem cresce até o limite do container */
+        max-width: 300px; /* Mas não passa de 300px para não perder qualidade */
+        margin-top: 3rem; /* Espaço entre texto e imagem */
+        margin-left: 0; 
+    }
+
+    .titulo{
+        font-size: 3.5rem; /* Diminui o título no mobile */
+    }
+
+    /* Ajustes finos de fontes para telas menores */
+    .Cardapio .container span {
+        font-size: 4rem;
+    }
+
+    #textocardapio {
+        font-size: 2rem;
+    }
+
+    .btn-cardapio {
+        font-size: 2rem;
+        width: 100%; /* Botão largo para facilitar o clique com o polegar */
+        max-width: 250px;
+        margin: 2rem auto 0 auto; /* Centraliza o botão */
+    }
+
+    section.Sobre {
+        margin-top: 10rem; /* Reduz o espaço excessivo superior */
+    }
+
+    .Sobre .container {
+        flex-direction: column; /* Empilha imagem e texto na seção Sobre */
+        text-align: center;
+        padding: 2rem;
+        margin: 0 5%; 
+    }
+
+    .Sobre .tituloSobre {
+        text-align: center; 
+        padding-left: 0; 
+        font-size: 3rem; 
+        margin-top: 2rem;
+    }
+
+    .Sobre .texto {
+        font-size: 1.8rem; /* Tamanho confortável para leitura no mobile */
+        padding: 2rem; 
+        text-align: justify; /* Melhora a organização visual do bloco de texto */
+    }
+
+    .Sobre .container img {
+        width: 100%; 
+        max-width: 400px; 
+        padding: 2rem;
+        margin: 0 auto; 
+    }
+
+    .footer .box-container .box {
+        flex: 1 1 100%; /* Faz cada seção do footer ocupar 100% da largura da tela */
+        text-align: center; /* Centraliza links e textos no footer mobile */
+    }
+
+    .Contatos .row {
+        flex-direction: column; /* Empilha o formulário verticalmente */
+        padding: 2rem;
+        margin: 2rem 5%;
+    }
+
+    .Contatos .row form .box {
+        width: 100%; /* Os inputs agora ocupam toda a largura da tela no mobile */
+        font-size: 1.6rem;
+    }
+
+    .Contatos .row .btn {
+        width: 100%; /* Botão "Enviar" ocupa toda a largura */
+    }
+
+    .footer {
+        padding: 3rem 2rem;
+        text-align: center; 
+    }
+
+    .footer .box-container {
+        flex-direction: column; /* As colunas viram linhas únicas */
+        align-items: center; 
+        gap: 3rem;
+    }
+
+    .footer .box-container .box {
+        width: 100%;
+        text-align: center; 
+    }
+
+    .footer .credito {
+        font-size: 1.6rem; /* Reduz o texto de copyright para não quebrar linha */
+    }
+}
+
+@media (max-width: 450px){
+    html {
+        font-size: 50%; /* Escala ainda menor para celulares muito pequenos (iPhone SE, etc) */
+    }
+
+    section.Home {
+        min-height: 50vh; /* Home menor para telas minúsculas */
+        background-attachment: scroll; /* Melhora a performance de rolagem em celulares básicos */
+    }
+    
+}
